@@ -41,6 +41,10 @@ window.SITE = {
     { id: 4, std: "t2", term2: true, date: "2026-11", book: true, link: "https://lamiaa2010.github.io/alzahraa-digital-tech-g11-term2/",
       title: { ar: "التقنية الرقمية <span class='bn'><i>٢</i><i>-</i><i>٢</i></span> <span class='gr'>(ثانية ثانوي)</span>", en: "Interactive Digital Technology 2-2 (Grade 11)" },
       desc: { ar: "كتاب تفاعلي لمنهج ثانية ثانوي، بنفس أسلوب التفاعل والفيديو وأوراق العمل.",
-              en: "An interactive book for the Grade 11 course, with the same animation, video and worksheets." } }
+              en: "An interactive book for the Grade 11 course, with the same animation, video and worksheets." } },
+    { id: 5, std: "8", date: "2026-12", book: true, link: "https://lamiaa2010.github.io/lamiaa-ai-plan/",
+      title: { ar: "الذكاء الاصطناعي <span class='gr'>(حاسب إثرائي)</span>", en: "Artificial Intelligence (Enrichment Computer)" },
+      desc: { ar: "ملف تفاعلي لمنهج الذكاء الاصطناعي، بنفس أسلوب التفاعل والفيديو وأوراق العمل.",
+              en: "An interactive file for the AI course, with the same animation, video and worksheets." } }
   ]
 };
