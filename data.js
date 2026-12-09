@@ -3,7 +3,7 @@
 // file: مسار الملف داخل فولدر files (صورة أو PDF) - اختياري
 // placeholder:true يعني مكان محجوز لحد ما تتبعت البيانات الحقيقية
 window.SITE = {
-  name: { ar: "لمياء توفيق", en: "Lamiaa Tawfeek" },
+  name: { ar: "م. لمياء توفيق", en: "Lamiaa Tawfeek" },
   role: { ar: "مهندسة ومعلمة حاسب آلي وروبوتات", en: "Engineer, Computer & Robotics Teacher" },
   tagline: {
     ar: "أصنع تجارب تعلّم تفاعلية تُلهم طالباتي وتنمّي مهاراتهن.",
